@@ -33,6 +33,10 @@ docker compose -f .\lab\compose.yaml down
 
 See `lab/README.md` for setup details.
 
+## Version note
+
+The assessment deliberately uses the pinned image `bkimminich/juice-shop:v20.2.0` so the lab can be reproduced against the exact version tested. This was not the latest Juice Shop release at the time of the assessment: v20.5.0 was released on 28 November 2026. The findings in this repository are observations against v20.2.0; they should not be assumed to apply unchanged to later versions. See the [Juice Shop release history](https://github.com/juice-shop/juice-shop/releases).
+
 ## Project layout
 
 ```text

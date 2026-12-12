@@ -23,7 +23,9 @@ Check the response from PowerShell:
 curl.exe -I http://127.0.0.1:3000/
 ```
 
-The lab used the pinned image `bkimminich/juice-shop:v20.2.0`. Confirm the container image before testing:
+The assessment used the pinned image `bkimminich/juice-shop:v20.2.0` to preserve the tested environment. It was not the latest release at the time: Juice Shop v20.5.0 was released on 28 November 2026. Do not change the pinned image and assume the findings still apply; assess and retest any different version separately. See the [release history](https://github.com/juice-shop/juice-shop/releases).
+
+Confirm the container image before testing:
 
 ```powershell
 docker compose -f .\lab\compose.yaml images
@@ -39,9 +41,11 @@ docker compose -f .\lab\compose.yaml images
 
 Keep the Burp target scope limited to `127.0.0.1:3000`. Do not point these test steps at the public demo or any other installation.
 
-## Test accounts
+## Test accounts and evidence handling
 
-Two synthetic accounts were used for the basket and feedback checks. Their identifying email addresses and tokens are intentionally omitted from the repository. The assessment refers to them as Account A (user ID 25) and Account B (user ID 26), matching the captured local test data.
+Two synthetic accounts were used for the basket and feedback checks. The assessment refers to them as Account A (user ID `25`) and Account B (user ID `26`).
+
+The HTTP text copies mask account email addresses and redact session tokens where appropriate. The original screenshots are intentionally unedited and may visibly show disposable lab account identifiers, credentials and session tokens. This means the account details and secrets are **not fully omitted from the repository**. The screenshots are retained unchanged as original evidence; treat every displayed credential or token as exposed and never reuse it. Keep the repository private while these screenshots are present. These are local training accounts, not real customer accounts.
 
 ## Stop the lab
 

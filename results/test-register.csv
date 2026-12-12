@@ -1,7 +1,7 @@
 Test ID,Finding,Scenario,Status,CVSS 3.1,Severity,Execution date,Target version,Evidence status
-T-001,F-001,Login SQL injection and administrator session,Confirmed,9.8,Critical,2026-12-11,v20.2.0,HTTP text pair and original screenshots included; screenshot and response text are separate captures
-T-002,F-002,DOM XSS through search fragment and browser execution,Confirmed,6.1,Medium,Not recorded,v20.2.0,Browser screenshots retained; no server request expected for URL fragment
-T-003,F-003,Cross-account basket read from Account B to Account A,Confirmed,4.3,Medium,2026-12-12,v20.2.0,HTTP captures and original screenshots included
-T-004,F-004,Unauthenticated access to Prometheus metrics,Confirmed,5.3,Medium,2026-12-12,v20.2.0,Original request/response export and screenshot included
-T-005,F-005,Unauthenticated read of acquisitions.md,Confirmed,5.3,Medium,2026-12-12,v20.2.0,Original request/response export and screenshot included
-T-006,F-006,Feedback record created with another user's ID,Confirmed,4.3,Medium,2026-12-12,v20.2.0,HTTP text pair records UserId 25; original screenshot included as supporting context
+T-001,F-001,Login SQL injection and administrator session,Confirmed,9.8,Critical,2026-12-11,v20.2.0,Sanitized HTTP text pair and unedited screenshots included; bypass response text and screenshot are separate sends
+T-002,F-002,DOM XSS through search fragment and browser execution,Confirmed,6.1,Medium,Not recorded,v20.2.0,Unedited browser screenshots retained; URL fragment is not sent in an HTTP request; execution date not recorded
+T-003,F-003,Cross-account basket read from Account B to Account A,Confirmed,4.3,Medium,2026-12-12,v20.2.0,Sanitized HTTP text copies and unedited screenshots included
+T-004,F-004,Unauthenticated access to Prometheus metrics,Confirmed,5.3,Medium,2026-12-12,v20.2.0,Sanitized request/response text copies and unedited screenshot included; request has extra blank line and Content-Length 26 caveat documented
+T-005,F-005,Unauthenticated read of acquisitions.md,Confirmed,5.3,Medium,2026-12-12,v20.2.0,Sanitized request/response text copies and unedited screenshot included; request has extra blank line and Content-Length 26 caveat documented
+T-006,F-006,Feedback record created with another user's ID,Confirmed,4.3,Medium,2026-12-12,v20.2.0,Sanitized HTTP text pair records UserId 25; unedited screenshot is a separate supporting submission

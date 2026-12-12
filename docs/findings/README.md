@@ -7,6 +7,6 @@
 | F-003 | Cross-account basket read | 4.3 | Medium | A01 Broken Access Control |
 | F-004 | Public metrics endpoint | 5.3 | Medium | A02 Security Misconfiguration |
 | F-005 | Public access to `acquisitions.md` | 5.3 | Medium | A02 Security Misconfiguration |
-| F-006 | Feedback author ID tampering | 4.3 | Medium | A01 Broken Access Control |
+| F-006 | Feedback author ID tampering (CWE-915) | 4.3 | Medium | A01 Broken Access Control |
 
-Each finding note contains the observed behaviour, impact, evidence paths and recommended fix.
+Each finding note contains the observed behaviour, impact, evidence paths and recommended fix. CVSS impact assumptions and evidence limitations are documented in the assessment report.
