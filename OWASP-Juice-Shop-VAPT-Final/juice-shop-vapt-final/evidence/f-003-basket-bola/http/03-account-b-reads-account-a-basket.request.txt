@@ -1,0 +1,17 @@
+GET /rest/basket/6 HTTP/1.1
+Host: 127.0.0.1:3000
+sec-ch-ua-platform: "Windows"
+Authorization: Bearer [REDACTED]
+Accept-Language: en-US,en;q=0.9
+sec-ch-ua: "Not-A.Brand";v="24", "Chromium";v="146"
+sec-ch-ua-mobile: ?0
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36
+Accept: application/json, text/plain, */*
+X-User-Email: [ACCOUNT B EMAIL]
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: http://127.0.0.1:3000/
+Accept-Encoding: gzip, deflate, br
+Cookie: [REDACTED]
+Connection: keep-alive

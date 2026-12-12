@@ -1,0 +1,26 @@
+# Secrets and local configuration
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+secrets.*
+
+# Raw traffic, sessions and browser state
+*.har
+*.burp
+*.burpconfig
+*.session
+*.log
+.browsers/
+
+# Private working notes
+private-notes*
+lab-notes*
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

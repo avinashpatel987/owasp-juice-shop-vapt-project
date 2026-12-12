@@ -1,0 +1,13 @@
+HTTP/1.1 304 Not Modified
+Access-Control-Allow-Origin: *
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Feature-Policy: payment 'self'
+X-Recruiting: /#/jobs
+Accept-Ranges: bytes
+Cache-Control: public, max-age=0
+Last-Modified: Thu, 10 Dec 2026 18:52:07 GMT
+ETag: W/"24b1-1a2614c6abe"
+Date: Thu, 10 Dec 2026 20:17:39 GMT
+Connection: keep-alive
+Keep-Alive: timeout=5
